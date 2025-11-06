@@ -1,0 +1,11 @@
+{
+  "name": "cloud-native-cicd-observability-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node HTTP server for Kubernetes/Argo CD CI/CD demo",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "license": "MIT"
+}
